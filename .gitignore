@@ -1,0 +1,58 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# ======================
+# Ambiente virtual
+# ======================
+venv/
+.env/
+.env.*
+.venv/
+
+# ======================
+# Django
+# ======================
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# Arquivos de configuração sensíveis
+local_settings.py
+settings_local.py
+
+# Migrações (opcional)
+# Se estiver em time, geralmente NÃO ignore
+# */migrations/
+
+# ======================
+# Node / Front-end (se existir)
+# ======================
+node_modules/
+dist/
+build/
+
+# ======================
+# IDEs / Editores
+# ======================
+.vscode/
+.idea/
+*.iml
+
+# ======================
+# Sistema operacional
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Docker (se usar)
+# ======================
+.env.docker
+docker-compose.override.yml
